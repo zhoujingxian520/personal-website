@@ -98,6 +98,15 @@ const techniques = rendered.flatMap(({ id, data, Content }) => (
   .writing-catalog ul:last-child { margin-bottom: 0; }
   .technique-heading { font: 400 23px var(--serif); margin: 0 0 12px; }
   .writing-examples h4 { font-weight: 500; font-size: 12px; margin: 0 0 12px; color: #6b5643; }
-  .writing-prose :global(a[id^="occ-tr-"]) { scroll-margin-top: 120px; }
-  .writing-prose :global(a[id^="occ-tr-"]:target) { background: #eee9df; }
+  .writing-prose :global(a[id^="occ-tr-"]) {
+    color: #4f463f;
+    text-decoration: none;
+    background-image: linear-gradient(transparent 45%, #efd992 45% 92%, transparent 92%);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    scroll-margin-top: 120px;
+  }
+  @media (forced-colors: active) {
+    .writing-prose :global(a[id^="occ-tr-"]) { text-decoration: underline; }
+  }
 </style>
