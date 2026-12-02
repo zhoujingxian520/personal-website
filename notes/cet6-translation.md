@@ -403,6 +403,295 @@ promote sustainable development — 促进可持续发展
 
 **本篇最终复习优先级：** 先掌握 `make breakthroughs in`、`be deeply rooted in`、`a driving force behind`、`inspire sb. to do sth.` 这四组高复用表达，再熟悉定语从句、现在完成时和现在分词结构的实际运用。
 
+## tr-003 2025年12月六级翻译第二套：节俭
+
+> 依据所附学习笔记整理。参考译文沿用材料所标注的「14 分档参考译文」。
+
+### 中文原文
+
+节俭是中华民族的传统美德。
+
+在古代中国，生产率低，我们的祖先深知劳动成果来之不易，因此遵循节俭的理念。
+
+在物质极其丰富的今天，中国人仍然坚持节俭的生活方式，这体现了理性消费和尊重劳动的哲学。
+
+近年来，中国政府不断加大节约型社会建设力度，倡导“光盘运动”减少食物浪费，倡导简单低碳的生活方式，推进资源循环利用，反对过度消费。
+
+发展一个以保护为导向的社会，已切实推动了中国经济的高质量发展。
+
+### 参考译文
+
+Frugality is [[tf-015|a traditional virtue of the Chinese nation]].
+
+In ancient China, [[tf-010|where productivity was low]], our ancestors [[tf-016|understood that the fruits of labor were hard-won]] and therefore [[tf-017|followed the principle of frugality]].
+
+[[tf-018|Even in today's age of material abundance]], Chinese people continue to embrace a frugal lifestyle, [[tf-012|reflecting a philosophy of rational consumption and respect for labor]].
+
+In recent years, the Chinese government [[tf-019|has stepped up efforts to build]] a [[tf-023|conservation-oriented]] society [[tf-020|by promoting the Clean Plate Campaign to reduce food waste, encouraging people to adopt a simple, low-carbon lifestyle, promoting the recycling and reuse of resources, and discouraging excessive consumption]].
+
+[[tf-021|Building such a society]] [[tf-022|has effectively promoted high-quality economic development in China]].
+
+### 订正与笔记
+
+#### 2. 全文核心翻译知识点
+
+| 句次 | 翻译重点 | 中英对应与用法 |
+| --- | --- | --- |
+| 第 1 句 | 文化概念与搭配 | `frugality` 是名词“节俭”，`frugal` 是形容词“节俭的”。“中华民族的传统美德”用 `a traditional virtue of the Chinese nation`。 |
+| 第 2 句 | 背景、认知与因果 | `where productivity was low` 补充古代中国的背景，`understood that ...` 交代祖先知道的内容，`therefore` 引出遵循节俭原则的做法。背诵词组用原形 `follow the principle of frugality`，正文随叙事用过去式 `followed`。 |
+| 第 3 句 | 让步与理念 | `Even in today's age of material abundance` 突出物质丰富与仍然节俭之间的让步关系。用 `reflecting` 引出并列的 `rational consumption` 和 `respect for labor`。 |
+| 第 4 句 | 目标与并列措施 | `has stepped up efforts to build a conservation-oriented society` 交代建设目标。减浪费、倡导低碳生活、循环利用资源和反对过度消费统一放在 `by` 后。 |
+| 第 5 句 | 跨句指代与结果 | `Building such a society` 整体作主语，其中 `such a society` 回指第 4 句的 `a conservation-oriented society`。用 `has effectively promoted` 表示已经取得的成效。 |
+
+##### 文化负载词与意译
+
+- **劳动成果**用 `the fruits of labor`，其中 `fruits` 比喻劳动带来的成果。
+- **来之不易**用复合形容词 `hard-won`，表示经过艰苦努力才获得。可迁移到 `hard-won achievements`（来之不易的成就）、`hard-won victory`（来之不易的胜利）、`hard-won progress`（来之不易的进步）。
+- **以保护为导向**用 `conservation-oriented`，其中 `conservation` 涵盖保护、节约和合理利用资源，`-oriented` 表明导向。`resource-conserving society` 是强调节约资源、减少浪费时的意译。本篇第 4 句用 `conservation-oriented society` 建立指代对象，第 5 句用 `Building such a society` 承接。
+
+#### 3. 高分句型与迁移例句
+
+##### 句型一 · `A is a traditional virtue of B`
+
+用 `a traditional virtue of` 引出所属群体。多个并列主语可用复数 `virtues`。
+
+- 尊老爱幼是中华民族的传统美德。
+
+  Respecting the elderly and caring for the young are traditional virtues of the Chinese nation.
+
+- 勤劳是中华民族长期以来推崇的传统美德。
+
+  Diligence is a traditional virtue that has long been valued by the Chinese people.
+
+##### 句型二 · `In ..., where ..., 主句`
+
+用非限制性定语从句补充背景。`where` 对应地点或场景，如 `ancient China`。先行词是时间，如 `ancient times`，用 `when`。
+
+- 在古代，交通不便，人们主要依靠传统交通方式。
+
+  In ancient times, when transportation was inconvenient, people relied heavily on traditional means of transport.
+
+- 在现代社会，科技快速发展，人们能够获得更多教育资源。
+
+  In modern society, where technology is advancing rapidly, people have access to more educational resources.
+
+##### 句型三 · `understand that + 完整句子`
+
+`that` 引导宾语从句，展开所知道的内容。可按语义换用 `realize that`、`recognize that` 或 `be aware that`。
+
+- 人们越来越认识到环境保护对可持续发展至关重要。
+
+  People are increasingly aware that environmental protection is essential to sustainable development.
+
+- 年轻人应该认识到实践经验与理论知识同样重要。
+
+  Young people should realize that practical experience is just as important as theoretical knowledge.
+
+##### 句型四 · `follow the principle of + 名词/动名词`
+
+`follow` 表示“遵循”，`of` 后接名词或动名词短语。
+
+- 我们应该遵循可持续发展的原则。
+
+  We should follow the principle of sustainable development.
+
+- 政府应该遵循以人为本的原则。
+
+  Governments should follow the principle of putting people first.
+
+##### 句型五 · `Even in an age of ..., 主句`
+
+`Even` 表示让步，`in an age of` 引出时代背景。主句常用 `still`、`continue to` 或 `remain` 表达延续。
+
+- 即使在科技高度发达的今天，人们仍然需要阅读纸质书籍。
+
+  Even in an age of advanced technology, people still need to read printed books.
+
+- 即使在经济快速发展的今天，环境保护仍然十分重要。
+
+  Even in an age of rapid economic growth, environmental protection remains essential.
+
+##### 句型六 · `..., reflecting a philosophy of...`
+
+用现在分词短语补充说明主句所述做法体现的观念。可扩展为 `reflecting a growing awareness of ...` 或 `reflecting a growing sense of ...`。
+
+- 越来越多的人选择绿色出行，体现了人们日益增强的环保意识。
+
+  More people are choosing green transportation, reflecting a growing awareness of environmental protection.
+
+- 年轻人积极参与志愿服务，体现了他们日益增强的社会责任感。
+
+  Young people actively participate in volunteer activities, reflecting a growing sense of social responsibility.
+
+##### 句型七 · `step up efforts to do sth. by doing sth.`
+
+`to do` 交代努力的目标，`by doing` 交代实现目标的方式。
+
+- 中国政府加大环境保护力度，通过推广清洁能源和减少污染来实现可持续发展。
+
+  The Chinese government has stepped up efforts to promote sustainable development by expanding the use of clean energy and reducing pollution.
+
+- 学校加大教育改革力度，通过改进教学方法和增加实践机会来提高学生的综合能力。
+
+  Schools have stepped up efforts to improve education by reforming teaching methods and providing more practical opportunities.
+
+##### 句型八 · `by doing A, doing B, and doing C`
+
+把多个同层级的措施写成并列的动名词短语，共用一个 `by`。
+
+- 政府可以通过完善法律法规、加强公众教育和推广绿色技术来保护环境。
+
+  The government can protect the environment by improving laws and regulations, raising public awareness, and promoting green technologies.
+
+- 大学生可以通过参加社会实践、开展团队合作和积累工作经验来提高自身能力。
+
+  College students can improve their abilities by participating in social activities, engaging in teamwork, and gaining work experience.
+
+##### 句型九 · `Doing sth. + 谓语`
+
+把一个行为作为句子主语，后接 `helps ...`、`promotes ...` 或 `contributes to ...` 等谓语。
+
+- 保护传统文化有助于增强民族认同感。
+
+  Protecting traditional culture helps strengthen national identity.
+
+- 发展清洁能源有助于减少环境污染。
+
+  Developing clean energy helps reduce environmental pollution.
+
+##### 句型十 · `effectively promote + 名词`
+
+`effectively` 修饰 `promote`，后接表示成果或发展的名词短语。用 `has/have effectively promoted` 表达已有成效。
+
+- 科技创新有效推动了经济发展。
+
+  Technological innovation has effectively promoted economic development.
+
+- 教育改革有效促进了社会进步。
+
+  Educational reform has effectively promoted social progress.
+
+##### 句型十一 · `A is oriented toward B`
+
+`toward` 后接名词或动名词。用作前置定语时，可写成 `conservation-oriented` 一类复合形容词。
+
+- 经济发展应该以可持续发展为导向。
+
+  Economic development should be oriented toward sustainability.
+
+- 教育应该以学生的全面发展为导向。
+
+  Education should be oriented toward the overall development of students.
+
+#### 4. 全文核心语料库
+
+##### 传统文化与道德
+
+| 中文 | 英文 |
+| --- | --- |
+| 节俭 | frugality |
+| 传统美德 | traditional virtue |
+| 中华民族 | the Chinese nation |
+| 祖先 | ancestors |
+| 劳动成果 | the fruits of labor |
+| 来之不易的 | hard-won |
+| 尊重劳动 | respect for labor |
+| 遵循节俭的原则 | follow the principle of frugality |
+
+##### 社会生活与消费
+
+| 中文 | 英文 |
+| --- | --- |
+| 物质丰富 | material abundance |
+| 坚持节俭的生活方式 | continue to embrace a frugal lifestyle |
+| 理性消费 | rational consumption |
+| 反对过度消费 | discourage excessive consumption |
+| 减少食物浪费 | reduce food waste |
+| 倡导光盘运动 | promote the Clean Plate Campaign |
+
+##### 环境保护与资源利用
+
+| 中文 | 英文 |
+| --- | --- |
+| 建设节约型社会 | build a conservation-oriented society |
+| 采取简单低碳的生活方式 | adopt a simple, low-carbon lifestyle |
+| 推进资源循环利用 | promote the recycling and reuse of resources |
+| 资源循环利用（简洁表达） | resource recycling and reuse |
+| 环境保护 | environmental protection |
+| 可持续发展 | sustainable development |
+
+##### 政府治理与经济发展
+
+| 中文 | 英文 |
+| --- | --- |
+| 加大力度做某事 | step up efforts to do sth. |
+| 促进、推动、倡导 | promote |
+| 劝阻、不鼓励 | discourage |
+| 有效推动 | effectively promote |
+| 高质量发展 | high-quality development |
+| 经济高质量发展 | high-quality economic development |
+
+#### 5. 题型分类
+
+| 题型 | 相关内容 |
+| --- | --- |
+| 文化类 | 中华民族传统美德、节俭理念 |
+| 社会类 | 理性消费、尊重劳动、生活方式 |
+| 政治治理类 | 政府倡导光盘运动、建设节约型社会 |
+| 经济类 | 资源利用、经济高质量发展 |
+| 环境类 | 低碳生活、减少浪费、资源循环利用 |
+
+本篇最主要的主题是社会类和文化类，同时涉及环境保护与经济发展。
+
+#### 6. 全文翻译技巧总结
+
+1. **先交代背景，再写主要信息。** “在物质极其丰富的今天”用 `Even in today's age of material abundance` 前置，随后写人们仍然坚持的做法。
+2. **把压缩的中文展开成完整从句。** “深知劳动成果来之不易”写成 `understood that the fruits of labor were hard-won`，让 `that` 从句明确“深知”的内容。
+3. **把同层级的措施放进一个并列结构。** 第 4 句先写建设目标，再用 `by promoting ..., encouraging ..., promoting ..., and discouraging ...` 串起四项措施。
+4. **根据宾语选择动词。** 可用 `promote a campaign` 对应“倡导活动”，`encourage people to adopt ...` 对应“倡导人们采取某种做法”，`discourage excessive consumption` 对应“反对过度消费”。迁移时，“推进资源循环利用”也可用 `advance resource recycling and reuse`。
+5. **根据语境意译文化负载词。** 先明确“成果”“来之不易”和“保护”的含义，再选对应搭配。复习时可对照第二部分的三个词汇辨析。
+6. **让句式服务于句意。** 定语从句补充背景，宾语从句展开认知内容，`reflecting ...` 补充说明，`Building such a society` 把建设行为整体作为主语。用 `hard-won`、`low-carbon`、`conservation-oriented` 等复合形容词压缩修饰语。
+
+#### 7. 学习总结
+
+##### 1. 本篇最值得掌握的五组表达
+
+| 表达 | 中文 |
+| --- | --- |
+| the fruits of labor | 劳动成果 |
+| hard-won achievements | 来之不易的成就 |
+| follow the principle of | 遵循……的原则 |
+| step up efforts to | 加大力度做…… |
+| high-quality economic development | 经济高质量发展 |
+
+##### 2. 本篇最值得掌握的五个句型
+
+1. Even in an age of..., 主句.
+2. ..., reflecting a growing awareness of...
+3. follow the principle of + 名词/动名词.
+4. step up efforts to do sth. by doing sth.
+5. Doing sth. effectively promotes...
+
+##### 3. 未来遇到类似题目的迁移方向
+
+- 传统文化类：traditional virtue、the Chinese nation、traditional values。
+- 社会治理类：step up efforts to、promote、discourage。
+- 环境保护类：low-carbon lifestyle、environmental protection、resource recycling。
+- 经济发展类：sustainable development、high-quality economic development。
+- 社会意识类：reflecting a growing awareness of...。
+
+##### 4. 最终学习目标
+
+复习时可以先看中文提示，再独立写出对应的英文搭配。
+
+- 遇到“传统美德”，能够想到 traditional virtue。
+- 遇到“来之不易”，能够想到 hard-won。
+- 遇到“遵循……原则”，能够想到 follow the principle of。
+- 遇到“加大……力度”，能够想到 step up efforts to。
+- 遇到“通过多种措施实现目标”，能够想到 by doing A, doing B, and doing C。
+- 遇到“以……为导向”，能够想到 be oriented toward 或 -oriented。
+- 遇到“有效推动……发展”，能够想到 effectively promote。
+
 # 译法讲解
 
 ## tf-001 同位语与并列谓语
@@ -572,3 +861,131 @@ X has become a powerful driving force behind Y.
 Digital technology has become a powerful driving force behind economic growth.
 
 数字技术已经成为推动经济增长的强大动力。
+
+## tf-015 用 a traditional virtue of 表达某群体的传统美德
+
+**迁移模板**　`A is a traditional virtue of B`
+
+用 `a traditional virtue of` 引出所属群体。多个并列主语可用复数 `virtues`。
+
+- 尊老爱幼是中华民族的传统美德。
+
+  Respecting the elderly and caring for the young are traditional virtues of the Chinese nation.
+
+- 勤劳是中华民族长期以来推崇的传统美德。
+
+  Diligence is a traditional virtue that has long been valued by the Chinese people.
+
+## tf-016 understand that 引出认知内容
+
+**迁移模板**　`understand that + 完整句子`
+
+`that` 引导宾语从句，展开所知道的内容。可按语义换用 `realize that`、`recognize that` 或 `be aware that`。
+
+- 人们越来越认识到环境保护对可持续发展至关重要。
+
+  People are increasingly aware that environmental protection is essential to sustainable development.
+
+- 年轻人应该认识到实践经验与理论知识同样重要。
+
+  Young people should realize that practical experience is just as important as theoretical knowledge.
+
+## tf-017 follow the principle of 表示遵循原则
+
+**迁移模板**　`follow the principle of + 名词/动名词`
+
+`follow` 表示“遵循”，`of` 后接名词或动名词短语。
+
+- 我们应该遵循可持续发展的原则。
+
+  We should follow the principle of sustainable development.
+
+- 政府应该遵循以人为本的原则。
+
+  Governments should follow the principle of putting people first.
+
+## tf-018 Even in an age of 表达让步
+
+**迁移模板**　`Even in an age of ..., 主句`
+
+`Even` 表示让步，`in an age of` 引出时代背景。主句常用 `still`、`continue to` 或 `remain` 表达延续。
+
+- 即使在科技高度发达的今天，人们仍然需要阅读纸质书籍。
+
+  Even in an age of advanced technology, people still need to read printed books.
+
+- 即使在经济快速发展的今天，环境保护仍然十分重要。
+
+  Even in an age of rapid economic growth, environmental protection remains essential.
+
+## tf-019 step up efforts to 表示加大力度
+
+**迁移模板**　`step up efforts to do sth. by doing sth.`
+
+`to do` 交代努力的目标，`by doing` 交代实现目标的方式。
+
+- 中国政府加大环境保护力度，通过推广清洁能源和减少污染来实现可持续发展。
+
+  The Chinese government has stepped up efforts to promote sustainable development by expanding the use of clean energy and reducing pollution.
+
+- 学校加大教育改革力度，通过改进教学方法和增加实践机会来提高学生的综合能力。
+
+  Schools have stepped up efforts to improve education by reforming teaching methods and providing more practical opportunities.
+
+## tf-020 by doing 引出并列措施
+
+**迁移模板**　`by doing A, doing B, and doing C`
+
+把多个同层级的措施写成并列的动名词短语，共用一个 `by`。
+
+- 政府可以通过完善法律法规、加强公众教育和推广绿色技术来保护环境。
+
+  The government can protect the environment by improving laws and regulations, raising public awareness, and promoting green technologies.
+
+- 大学生可以通过参加社会实践、开展团队合作和积累工作经验来提高自身能力。
+
+  College students can improve their abilities by participating in social activities, engaging in teamwork, and gaining work experience.
+
+## tf-021 动名词短语作主语
+
+**迁移模板**　`Doing sth. + 谓语`
+
+把一个行为作为句子主语，后接 `helps ...`、`promotes ...` 或 `contributes to ...` 等谓语。
+
+- 保护传统文化有助于增强民族认同感。
+
+  Protecting traditional culture helps strengthen national identity.
+
+- 发展清洁能源有助于减少环境污染。
+
+  Developing clean energy helps reduce environmental pollution.
+
+## tf-022 effectively promote 表示有效推动
+
+**迁移模板**　`effectively promote + 名词`
+
+`effectively` 修饰 `promote`，后接表示成果或发展的名词短语。用 `has/have effectively promoted` 表达已有成效。
+
+- 科技创新有效推动了经济发展。
+
+  Technological innovation has effectively promoted economic development.
+
+- 教育改革有效促进了社会进步。
+
+  Educational reform has effectively promoted social progress.
+
+## tf-023 用 -oriented 表示导向
+
+**迁移模板**　`A is oriented toward B`
+
+`toward` 后接名词或动名词。用作前置定语时，可写成 `conservation-oriented` 一类复合形容词。
+
+- 经济发展应该以可持续发展为导向。
+
+  Economic development should be oriented toward sustainability.
+
+- 教育应该以学生的全面发展为导向。
+
+  Education should be oriented toward the overall development of students.
+
+本篇的 `conservation-oriented society` 指节约型社会。强调节约资源时也可用 `resource-conserving society`。
