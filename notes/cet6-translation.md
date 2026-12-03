@@ -710,7 +710,7 @@ In recent years, the Chinese government [[tf-019|has stepped up efforts to build
 2. [[tf-025|To address the severe water shortage in northern China]], the Chinese government implemented the South-to-North Water Diversion Project.
 3. It is a large-scale water conservancy project [[tf-005|designed to redistribute water resources across regions]].
 4. After decades of planning and preparation, construction began in 2002. The project [[tf-026|is divided into three routes]]: eastern, central, and western. The routes have a combined length of 4,350 kilometers, and the project is expected to benefit more than 400 million people.
-5. [[tf-011|Since it began supplying water in 2014, the project has transferred]] more than 50 billion cubic meters of water to northern China, [[tf-004|providing local residents with a reliable water supply]], improving the region's environment, and supporting sustainable economic growth.
+5. [[tf-011|Since it began supplying water in 2014, the project has transferred]] more than 50 billion cubic meters of water to northern China, [[tf-004|providing a reliable water supply for local residents]], improving the region's environment, and supporting sustainable economic growth.
 
 ### 订正与笔记
 
@@ -720,13 +720,35 @@ In recent years, the Chinese government [[tf-019|has stepped up efforts to build
 | 2/5 | address a severe shortage; implement a project | 目的可以前置：To address X, A introduced Y. |
 | 3/5 | redistribute resources across regions | project designed to do sth.，用过去分词后置定语说明功能。 |
 | 4/5 | be divided into; have a combined length of; benefit | 先按建设历程、工程规模、预期效益分组，再为每组选择主语和谓语。4亿 = 400 million。 |
-| 5/5 | transfer a total of; provide sb. with sth. | 从过去延续到复习材料所述时点，用 since + 过去时事件，主句用现在完成时；动词同形的三个 -ing 可并列列出成效。500亿 = 50 billion。 |
+| 5/5 | transfer a total of; provide sth. for sb. | 从过去延续到复习材料所述时点，用 since + 过去时事件，主句用现在完成时；动词同形的三个 -ing 可并列列出成效。500亿 = 50 billion。 |
+
+第 5 句也可写作 providing local residents with a reliable water supply。两种搭配见 [provide 译法讲解](#tf-028)。
 
 **长句怎么拆：** 先看信息关系，看它们能不能共用同一个主语和叙述焦点。第4句同时讲开工、规模和效益，拆开更易读；第5句先报调水量，再列同一工程带来的相关成效，能用一组平行结构。题中的数字是翻译练习材料，不是工程最新统计。
 
 **补充搭配：** place a strong emphasis on + 名词或动名词。注意 emphasis 的拼写及名词结构，例如：The program places a strong emphasis on improving access to healthcare.（该项目十分重视改善医疗服务可及性。）
 
 **复习小结：** 这篇最值得带走的是「with 补充对照」「目的不定式前置」和「先分信息组再决定拆句」。遇到工程类文章，再单独检查数字单位和时间线。
+
+## tr-005 2025年6月六级翻译第三套：粤港澳大湾区（1/5）
+
+### 中文原文
+
+第 1 句要点转述：粤港澳大湾区区位优越，交通基础设施发达，产业资源充足。
+
+### 参考译文
+
+The Guangdong-Hong Kong-Macao Greater Bay Area [[tf-027|boasts an exceptionally favorable geographical location, well-developed transport infrastructure, and abundant industrial resources]].
+
+### 订正与笔记
+
+| 重点 | 推荐表达 | 怎么用 |
+| --- | --- | --- |
+| 得天独厚的地理位置 | exceptionally favorable geographical location | 写出条件优越即可，不逐字翻四字格；也可用 an advantageous location。 |
+| 完善的交通基础设施 | well-developed transport infrastructure | well-developed 指建设和发展较成熟，不用 perfect。 |
+| 丰富的产业资源 | abundant industrial resources | abundant 强调数量充足；industrial 对应产业语境。 |
+
+**第 1 句小结：** 用一个 boasts 带出三个并列名词短语，一次写清区位、交通和产业优势。暂只整理第 1 句（1/5），其余未讲，不补写。
 
 # 译法讲解
 
@@ -1043,3 +1065,16 @@ To address + 问题，主句写谁采取了什么措施。address 表示应对�
 用 A is divided into B, C, and D 说明整体划分。若侧重由哪些部分组成，consist of 也可用。
 
 迁移：The course is divided into three modules: reading, writing, and speaking. 这门课程分为阅读、写作和口语三个模块。
+
+## tf-027 用 boast + 并列名词介绍优势
+
+在介绍城市、地区或机构时，boast + 名词可以表示「拥有值得称道的条件」，而非「吹嘘」。模板：X boasts A, B, and C。若是中性陈述，用 has 也可以。
+
+迁移：The university boasts modern laboratories, a well-stocked library, and strong industry partnerships. 这所大学拥有现代化的实验室、藏书丰富的图书馆，并与行业建立了紧密合作。
+
+## tf-028 用 provide 表达「为某人提供某物」
+
+- 主力：provide sth. for sb.，先说提供的事物。例：The new bus route provides a cheaper travel option for commuters. 这条新公交线路为通勤者提供了更便宜的出行选择。
+- 备用：provide sb. with sth.，先说接受者。例：The library provides students with access to digital journals. 图书馆让学生能够查阅电子期刊。
+
+两种搭配在这里意思相同，可根据上下文调整语序。
