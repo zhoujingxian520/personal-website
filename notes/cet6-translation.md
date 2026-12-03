@@ -692,6 +692,42 @@ In recent years, the Chinese government [[tf-019|has stepped up efforts to build
 - 遇到“以……为导向”，能够想到 be oriented toward 或 -oriented。
 - 遇到“有效推动……发展”，能够想到 effectively promote。
 
+## tr-004 2025年6月六级翻译第二套：南水北调
+
+### 中文原文
+
+以下是五句要点转述，便于复习，不是原题全文。
+
+1. 中国的水资源长期呈现南多北少的格局。
+2. 中国政府实施南水北调，旨在缓解北方严重缺水。
+3. 这项大型水利工程在不同地区之间重新调配水资源。
+4. 工程在多年规划筹备后于2002年开工，设东、中、西三线，全长4,350公里，预计惠及4亿多人。
+5. 2014年通水后，累计北调超过500亿立方米，改善了供水和生态条件，也支持了经济可持续发展。
+
+### 参考译文
+
+1. Since ancient times, China's water resources have been unevenly distributed, [[tf-024|with abundant supplies in the south but severe shortages in the north]].
+2. [[tf-025|To address the severe water shortage in northern China]], the Chinese government implemented the South-to-North Water Diversion Project.
+3. It is a large-scale water conservancy project [[tf-005|designed to redistribute water resources across regions]].
+4. After decades of planning and preparation, construction began in 2002. The project [[tf-026|is divided into three routes]]: eastern, central, and western. The routes have a combined length of 4,350 kilometers, and the project is expected to benefit more than 400 million people.
+5. [[tf-011|Since it began supplying water in 2014, the project has transferred]] more than 50 billion cubic meters of water to northern China, [[tf-004|providing local residents with a reliable water supply]], improving the region's environment, and supporting sustainable economic growth.
+
+### 订正与笔记
+
+| 句序 | 重点表达 | 可迁移用法 |
+| --- | --- | --- |
+| 1/5 | be unevenly distributed | 先说总体格局，再用 with 补充两组对照信息。 |
+| 2/5 | address a severe shortage; implement a project | 目的可以前置：To address X, A introduced Y. |
+| 3/5 | redistribute resources across regions | project designed to do sth.，用过去分词后置定语说明功能。 |
+| 4/5 | be divided into; have a combined length of; benefit | 先按建设历程、工程规模、预期效益分组，再为每组选择主语和谓语。4亿 = 400 million。 |
+| 5/5 | transfer a total of; provide sb. with sth. | 从过去延续到复习材料所述时点，用 since + 过去时事件，主句用现在完成时；动词同形的三个 -ing 可并列列出成效。500亿 = 50 billion。 |
+
+**长句怎么拆：** 先看信息关系，看它们能不能共用同一个主语和叙述焦点。第4句同时讲开工、规模和效益，拆开更易读；第5句先报调水量，再列同一工程带来的相关成效，能用一组平行结构。题中的数字是翻译练习材料，不是工程最新统计。
+
+**补充搭配：** place a strong emphasis on + 名词或动名词。注意 emphasis 的拼写及名词结构，例如：The program places a strong emphasis on improving access to healthcare.（该项目十分重视改善医疗服务可及性。）
+
+**复习小结：** 这篇最值得带走的是「with 补充对照」「目的不定式前置」和「先分信息组再决定拆句」。遇到工程类文章，再单独检查数字单位和时间线。
+
 # 译法讲解
 
 ## tf-001 同位语与并列谓语
@@ -989,3 +1025,21 @@ Digital technology has become a powerful driving force behind economic growth.
   Education should be oriented toward the overall development of students.
 
 本篇的 `conservation-oriented society` 指节约型社会。强调节约资源时也可用 `resource-conserving society`。
+
+## tf-024 用 with 补充两个对照状态
+
+主句先给总体判断，with 后放两种具体情况，常用 but 显示对照。
+
+迁移：Access to healthcare varies by location, with many facilities in cities but few in remote areas. 医疗服务的可及性因地区而异：城市设施多，偏远地区设施少。
+
+## tf-025 用目的不定式引出应对措施
+
+To address + 问题，主句写谁采取了什么措施。address 表示应对，比 solve 更适合不承诺彻底解决的场景。
+
+迁移：To address the shortage of nurses, the hospital expanded its training program. 为应对护士短缺，医院扩大了培训项目。
+
+## tf-026 用 be divided into 说明分组
+
+用 A is divided into B, C, and D 说明整体划分。若侧重由哪些部分组成，consist of 也可用。
+
+迁移：The course is divided into three modules: reading, writing, and speaking. 这门课程分为阅读、写作和口语三个模块。
