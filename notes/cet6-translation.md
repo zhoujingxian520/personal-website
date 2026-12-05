@@ -750,6 +750,41 @@ The Guangdong-Hong Kong-Macao Greater Bay Area [[tf-027|boasts an exceptionally 
 
 **第 1 句小结：** 用一个 boasts 带出三个并列名词短语，一次写清区位、交通和产业优势。暂只整理第 1 句（1/5），其余未讲，不补写。
 
+## tr-006 2026年6月六级翻译第一套：中国无人机产业与民用应用
+
+### 中文原文
+
+以下六条是题意转述，不是原题全文。
+
+1. 中国无人机产业近年增长很快，出口量居全球首位。
+2. 中国无人机稳定、成像清晰、易于操作，因此受到各国消费者欢迎，在民用领域也应用广泛。
+3. 无人机产业属于战略性新兴产业，无人机逐渐成为满足不同场景需求的智能助手。
+4. 在农村，无人机可识别农作物病虫害并喷洒农药。
+5. 在城市，无人机可快速配送新鲜农产品。
+6. 将来无人机将在更多领域发挥独特作用，为经济与社会发展带来新动力。
+
+### 参考译文
+
+1. In recent years, China's drone industry has developed rapidly, [[tf-029|with its export volume ranking first in the world]].
+2. Thanks to their excellent stability, high-definition imaging capabilities, and ease of operation, Chinese drones [[tf-030|are popular with consumers worldwide]] and are widely used in civilian applications.
+3. The drone industry is one of China's strategic emerging industries. Drones are gradually [[tf-031|evolving into intelligent assistants]] that meet the needs of a wide range of applications.
+4. In rural areas, drones can accurately identify crop pests and diseases and spray pesticides efficiently.
+5. In urban areas, drones can quickly deliver fresh produce.
+6. In the near future, drones will play a unique role in more fields, [[tf-004|providing new impetus for economic and social progress]].
+
+### 订正与笔记
+
+| 句序 | 重点表达与订正 | 可迁移用法 |
+| --- | --- | --- |
+| 1/6 | export volume；rank first in the world | 先陈述趋势，再用 with + 名词 + -ing 补一项数据或表现。排名为题意信息，不是最新市场统计。 |
+| 2/6 | ease of operation；civilian applications；be popular with | 深受青睐可用 be popular with 或 be highly favored by。Affection 常表示感情，不宜直接替换这里的谓语。 |
+| 3/6 | strategic emerging industry；evolve into | 真正成为智能助手的是 drones；the drone sector 指产业，可作 sees 或 is seeing 的主语，不能直接作 evolve into assistants 的主语。 |
+| 4/6 | identify crop pests and diseases；spray pesticides | 两个动作共用 can；accurately 修饰 identify，efficiently 修饰 spray。 |
+| 5/6 | in urban areas；fresh produce | 泛指城市也可用 in cities；若是特指某座城市，写 in the city 等，不直接写 in city。 |
+| 6/6 | play a unique role；provide new impetus for | 保留主句 + -ing 结果的框架。也可用 inject new impetus into；relieve 不表示“发挥价值”。 |
+
+**全文小结：** 产业增长用完成时和排名补充信息；写产品优势时连接原因与用户接受度；写实际应用时先找清动作的主语，再用农村与城市形成对照。结尾用 play a role 说明作用，再用 -ing 写它带来的影响。
+
 # 译法讲解
 
 ## tf-001 同位语与并列谓语
@@ -1078,3 +1113,21 @@ To address + 问题，主句写谁采取了什么措施。address 表示应对�
 - 备用：provide sb. with sth.，先说接受者。例：The library provides students with access to digital journals. 图书馆让学生能够查阅电子期刊。
 
 两种搭配在这里意思相同，可根据上下文调整语序。
+
+## tf-029 用 with + 名词 + -ing 补充伴随情况
+
+先写主句，再用 with + 名词 + -ing 补充同步发生的情况。-ing 动作的发出者是 with 后的名词。这一结构和只补充两个对照状态的 [tf-024](#tf-024) 相关。
+
+迁移：Public transport usage rose last year, with metro ridership setting a new record. 去年公共交通使用量上升，地铁客流创下新纪录。
+
+## tf-030 用 be popular with 表达受某类人欢迎
+
+be popular with + 人群，适合客观说明产品、服务或活动受欢迎。更正式也可用 be favored by + 人群；affection 是名词，通常不用来表达消费者偏好。
+
+迁移：The new reading program is popular with primary school students. 新的阅读活动很受小学生欢迎。
+
+## tf-031 用 evolve into 表达逐渐演变为
+
+把发生变化的事物放在主语位置：X gradually evolves into Y。先分清变化主体和描述背景，避免把产业、领域或地点误作真正发生变化的事物。
+
+迁移：The weekly meetup gradually evolved into a community science program. 每周聚会逐渐发展成一个社区科普项目。
