@@ -26,6 +26,11 @@ import {
   previewBackupImport,
   type BackupImportPreview,
 } from '../lib/notebook/backup.ts';
+import {
+  createDecemberExamPlan,
+  DECEMBER_PLAN_END,
+  DECEMBER_PLAN_START,
+} from '../lib/notebook/december-plan.ts';
 
 function getLocalDateString(offsetDays = 0): string {
   const date = new Date();
@@ -739,6 +744,20 @@ function initNotebook(): void {
     }
   }
 
+  function loadDecemberExamPlan(silent = false): void {
+    const preset = createDecemberExamPlan();
+    const persisted = store.save(preset, false);
+    if (selectedDate < DECEMBER_PLAN_START || selectedDate > DECEMBER_PLAN_END) {
+      selectedDate = DECEMBER_PLAN_START;
+      targetDateInput.value = selectedDate;
+    }
+    updateSaveStatus(persisted);
+    renderAll();
+    if (!silent) {
+      showToast('已载入 12.10–12.27 完整 18 天备考安排，可按日期切换并勾选打卡');
+    }
+  }
+
   function loadDemoTemplate(): void {
     commitData((draft) => {
       const nowIso = new Date().toISOString();
@@ -899,6 +918,7 @@ function initNotebook(): void {
   });
   mustEl('#nb-btn-generate-full').addEventListener('click', () => runScheduler('full_day'));
   mustEl('#nb-btn-generate-now').addEventListener('click', () => runScheduler('from_now'));
+  mustEl('#nb-btn-load-dec-plan').addEventListener('click', () => loadDecemberExamPlan(false));
   mustEl('#nb-btn-load-demo').addEventListener('click', loadDemoTemplate);
 
   // 快捷时长胶囊
@@ -1155,8 +1175,18 @@ function initNotebook(): void {
     }
   });
 
-  updateSaveStatus(store.persistent);
-  renderAll();
+  const isEmptyNotebook =
+    store.data.routines.length === 0 &&
+    store.data.mainTasks.length === 0 &&
+    store.data.smallTasks.length === 0 &&
+    Object.keys(store.data.schedulesByDate).length === 0;
+
+  if (isEmptyNotebook) {
+    loadDecemberExamPlan(true);
+  } else {
+    updateSaveStatus(store.persistent);
+    renderAll();
+  }
 }
 
 initNotebook();
