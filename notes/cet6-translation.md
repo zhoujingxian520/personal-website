@@ -785,6 +785,40 @@ The Guangdong-Hong Kong-Macao Greater Bay Area [[tf-027|boasts an exceptionally 
 
 **全文小结：** 产业增长用完成时和排名补充信息；写产品优势时连接原因与用户接受度；写实际应用时先找清动作的主语，再用农村与城市形成对照。结尾用 play a role 说明作用，再用 -ing 写它带来的影响。
 
+## tr-007 竹子的用途与文化寓意（六级翻译练习）
+
+### 中文原文
+
+题意分句概括（非完整原题）：①中国竹资源丰富，很早就开发利用；②竹子分布广、品种多；③竹子可做筷子和家具，也可建桥造屋；④自古有许多文人以竹入文入画；⑤竹竿笔直，寓意正直；⑥竹子适应性强，能在恶劣环境中生存，寓意坚韧；⑦数千年来，竹子象征中华民族的品格。
+
+### 参考译文
+
+China is rich in bamboo and was [[tf-032|among the first countries to develop and use bamboo resources]]. Bamboo is widely distributed across China and comes in many varieties. It is highly practical: people use it to make chopsticks, tables and chairs, and to build bridges and houses. [[tf-011|Since ancient times, countless writers and artists have created]] a wide range of literary works and paintings featuring bamboo. The straight stems of bamboo symbolize integrity. Bamboo is hardy and adaptable: [[tf-033|no matter how harsh the conditions are]], it can survive, which makes it a symbol of resilience. [[tf-034|For thousands of years]], bamboo has been regarded as a symbol of the character of the Chinese nation.
+
+### 订正与笔记
+
+- 分类：传统文化与美德。本篇为练习和订正，掌握程度未验证。七个要点可按“资源和用途 → 文艺作品 → 品格寓意”复述。
+- 不会抽象词时，先改写成事实或动作。比如“生命力强、适应力强”可写成 `It can survive and adapt to different conditions.`，“坚韧不拔”可写成 `the ability to stay strong in difficult conditions`。「正直」用 `integrity`，`kindness` 表示「善良」。`applicant` 表示「申请人」。写竹子的用途时，可用 `People use bamboo to ...`。
+- 主干检查：「竹子能生存」用主动语态 `bamboo can survive`。「被视为」用 `be regarded as`，其中 `regarded` 是过去分词。`countless writers and artists` 是复数主语，搭配 `have created`。
+- 「自古以来」用 `since ancient times`，「几千年来」用 `for thousands of years`。前者说起点，后者说时长。
+
+## tr-008 北京与文明交流（六级翻译模拟题三）
+
+### 中文原文
+
+题意分句概括（非完整原题）：①中华文化历史悠久，历来兼容并蓄；②中华文明重视不同文明间的理解和尊重；③北京的历史和传承见证中华文明的五项特征；④中国将借助北京作为古都和全国文化中心的优势，与各地加强文化交流，并共同推动文化发展、遗产保护和文明互鉴；⑤中国将践行全球文明倡议，以文化力量支持构建人类命运共同体。
+
+### 参考译文
+
+The Chinese nation has a long and rich cultural tradition and has long been open to ideas from other cultures. Chinese civilization has always valued mutual understanding and respect among different civilizations. Beijing, with its long history and rich cultural heritage, is [[tf-035|a powerful testament to]] the continuity, innovation, unity, inclusiveness and peacefulness of Chinese civilization. China will make better use of Beijing's strengths as a historic capital and the nation's cultural center. It will strengthen cultural exchanges with the rest of the world and work with others to foster cultural development and prosperity, protect cultural heritage, and promote exchanges and mutual learning among civilizations. China will put the Global Civilization Initiative into practice, [[tf-004|providing strong and lasting cultural support for building a community with a shared future for mankind]].
+
+### 订正与笔记
+
+- 分类：传统文化与美德。本篇为模拟练习，掌握程度未验证。第四个要点在英文里拆成两句，第二句用 `It` 承接 `China`，并列写出三个目标。
+- 「重视」这里用 `value`。`adore` 表示强烈的喜爱或崇敬。`culture` 是文化，`civilization` 是文明。「有力见证」也可用 `clearly shows` 表达。`improvement` 表示「改进」。
+- 三个并列目标用动词写清楚：`foster cultural development`、`protect cultural heritage`、`promote mutual learning among civilizations`。分别记住 `the Global Civilization Initiative` 和 `a community with a shared future for mankind`。
+- 全文顺序：先写文化态度，再举北京为证，最后写交流、保护和倡议。复习时优先核对主语、动词形式和核心词义，再看句式是否需要润色。
+
 # 译法讲解
 
 ## tf-001 同位语与并列谓语
@@ -1131,3 +1165,19 @@ be popular with + 人群，适合客观说明产品、服务或活动受欢迎�
 把发生变化的事物放在主语位置：X gradually evolves into Y。先分清变化主体和描述背景，避免把产业、领域或地点误作真正发生变化的事物。
 
 迁移：The weekly meetup gradually evolved into a community science program. 每周聚会逐渐发展成一个社区科普项目。
+
+## tf-032 用 among the first … to do 表达最早的一批
+
+用 **be among the first + 复数名词 + to do** 表示「属于最早做某事的一批」。若要明确指出谁排在第一，可用 **be the first + 单数名词 + to do**。例：Several villages were among the first communities to adopt solar power.
+
+## tf-033 用 no matter how 表达程度让步
+
+用 **no matter how + 形容词 + 主语 + 谓语** 表达「无论多么……」，从句保持陈述语序。例：No matter how challenging the project is, the team will complete it.
+
+## tf-034 用 for 和 since 区分时长与起点
+
+**for + 一段时间**，如 `for thousands of years`。**since + 时间起点**，如 `since ancient times`。描述持续到现在的状态或活动时，常用现在完成时，参见 [tf-011](#tf-011)。例：People have used this canal for more than a century.
+
+## tf-035 用 a testament to 表达……的见证
+
+**be a (powerful) testament to + 名词或名词短语** 表达某个事实是某种品质或成就的见证。也可用 **clearly show + 名词或从句**。例：The restored buildings are a testament to the city's commitment to protecting its heritage.
